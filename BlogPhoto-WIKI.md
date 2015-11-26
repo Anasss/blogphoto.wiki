@@ -1,10 +1,10 @@
-Welcome to the blogphoto wiki!
-
 Objectifs du Blog : 
 
 - Portfolio des photos prises
 - Rédiger un texte avec chaque photo
 - Rédiger des articles sur la photographie (Retour d'expérience, matériel utilisé)
+
+Extra TODOs : +1: Nom du blog, NDD, Compte réseaux sociaux (FB, Twitter, etc)
 
 Liste des idées à développer dans le site : 
 
